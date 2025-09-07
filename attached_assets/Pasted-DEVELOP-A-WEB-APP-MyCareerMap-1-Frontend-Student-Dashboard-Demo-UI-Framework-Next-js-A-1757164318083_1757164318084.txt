@@ -1,0 +1,97 @@
+DEVELOP A WEB APP MyCareerMap 
+
+1. Frontend (Student Dashboard + Demo UI)
+
+Framework: Next.js (App Router) with TypeScript
+
+Styling: Tailwind CSS + shadcn/ui (prebuilt modern UI components)
+
+Charts/Visuals: Chart.js / Recharts → for career match graphs, skill heatmaps, progress bars
+
+Routing & Navigation: Next.js App Router
+
+State Management: React hooks (lightweight, no Redux needed for MVP)
+
+👉 Why: Fast prototyping, clean UI, responsive for web + mobile browsers (judges will see polished screens quickly).
+
+2. Backend (APIs & Core Logic)
+
+Framework: FastAPI (Python)
+
+Server: Uvicorn with hot reload
+
+Core APIs:
+
+/api/careers → fetch seed careers + skills
+
+/api/assess → psychometric/skill test → % match
+
+/api/roadmap/{career} → generate 3-phase learning roadmap (rule-based + AI)
+
+👉 Why: FastAPI is lightweight, async, and integrates easily with AI APIs.
+
+3. AI/ML Layer (Personalization & Innovation)
+
+Platform: Google Cloud Vertex AI (or Gemini API if available)
+
+Models Used:
+
+Psychometric Classifier → maps answers → personality traits (Big 5 inspired)
+
+Career Recommendation Engine → hybrid scoring (skills + traits + demand)
+
+Generative Roadmap Assistant → auto-generate skill roadmap + learning steps
+
+Embeddings: For skill-career matching (pgvector / sentence-transformers if time permits)
+
+👉 Why: Judges want to see AI being used beyond Q&A → here AI is generating personalized roadmaps.
+
+4. Database & Storage
+
+Primary DB: PostgreSQL (store users, assessments, results, roadmaps)
+
+Vector DB (optional): pgvector (for skill embeddings & similarity search)
+
+Seed Data: JSON/CSV for careers, skills, resources (small dataset for demo)
+
+👉 Why: PostgreSQL is simple + widely supported. pgvector gives future scalability.
+
+5. Integrations
+
+Learning Resources: Coursera, NPTEL, YouTube APIs (or static curated dataset for demo)
+
+Job Market (Future-ready): LinkedIn Jobs API / Naukri (mocked in demo as demand score)
+
+Gamification: Custom service for badges & streaks
+
+👉 Why: Adds credibility — shows MyCareerMap can plug into real ecosystems.
+
+6. Cloud Infrastructure
+
+Platform: Google Cloud Platform (GCP)
+
+Compute: Cloud Run (containerized FastAPI), Vercel (for frontend)
+
+Data: Cloud SQL (Postgres), BigQuery (job trends analysis — stretch goal)
+
+AI/ML: Vertex AI (hosting & inference)
+
+Auth & Security: Firebase Auth (simple login)
+
+👉 Why: Cloud-native, scalable, and aligns with hackathon sponsor (Google Cloud).
+
+7. DevOps & Tools
+
+Version Control: GitHub (monorepo: /frontend, /backend)
+
+CI/CD: GitHub Actions → deploy to Vercel/Cloud Run
+
+Collaboration: GitHub Projects / Trello for task tracking
+
+Package Managers: npm (frontend), pip (backend)
+
+🚀 Summary
+
+MyCareerMap = Next.js (frontend) + FastAPI (backend) + Vertex AI (AI brain) + Postgres (data) + GCP (infra).
+
+Polished UI + AI-powered roadmap generation + gamified dashboard → stands out to judges.
